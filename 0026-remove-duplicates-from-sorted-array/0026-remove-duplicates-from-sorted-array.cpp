@@ -1,19 +1,15 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-
-        for (int i = 0; i < nums.size(); i++) {
-
-            for (int j = i + 1; j < nums.size(); j++) {
-
-                if (nums[i] == nums[j]) {
-
-                    nums.erase(nums.begin() + j);
-                    j--;
-                }
+        int i=0;
+        int j=1;
+        while(j<nums.size()){
+            if(nums[i]!=nums[j]){
+                i++;
+                nums[i]=nums[j];
             }
+             j++;
         }
-
-        return nums.size();
+        return i+1;
     }
 };
