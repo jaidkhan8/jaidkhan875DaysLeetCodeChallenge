@@ -59,6 +59,7 @@ public:
         for(int i=0;i<m;i++){
             pos[i]=pos[i]*pos[i];
         }
+         // case 4: MERGE BOTH ARRAY
 
         while(i<n and j<m){
             if(neg[i]<=pos[j]){
