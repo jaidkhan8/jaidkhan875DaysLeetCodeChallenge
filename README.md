@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0258-add-digits) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/2235-add-two-integers) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jaidkhan8/jaidkhan875DaysLeetCodeChallenge/tree/master/0345-reverse-vowels-of-a-string) |
